@@ -1,0 +1,16 @@
+
+# 环境变量和本地配置
+.env
+local.properties
+debug.keystore
+release.jks
+# Gradle 缓存和构建产物
+.gradle/
+build/
+app/build/
+.workbuddy-ai
+# IDE 配置
+.idea/
+
+# APK 安装包
+*.apk

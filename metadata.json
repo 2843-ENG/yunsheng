@@ -1,0 +1,6 @@
+{
+  "name": "云声",
+  "description": "基于 WebDAV 的云端音乐串流与本地音乐库播放器",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

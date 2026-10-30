@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">云声</string>
+    <string name="notification_channel_name">音乐播放</string>
+    <string name="notification_channel_desc">显示当前播放的音乐</string>
+</resources>
